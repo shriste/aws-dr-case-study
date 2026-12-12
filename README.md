@@ -57,8 +57,7 @@ not in use, so this is not a production monthly cost.
 - Scripted update of the restored RDS endpoint
 - A Pilot Light comparison under the same tests
 
-### Evidence
-
+## Evidence
 Screenshots are in the `images` folder.
 
 | Test | What the picture shows | Picture |
