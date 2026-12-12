@@ -57,6 +57,18 @@ not in use, so this is not a production monthly cost.
 - Scripted update of the restored RDS endpoint
 - A Pilot Light comparison under the same tests
 
+### Evidence
+
+Screenshots are in the `images` folder.
+
+| Test | What the picture shows | Picture |
+|------|------------------------|---------|
+| 1. Database recovery | WordPress post visible after restoring the RDS snapshot | [view](images/test1-wordpress-post-after-recovery.png) |
+| 2. EC2 recovery | EC2 stopped, then started again | [stopped](images/Test2-ec2-stop.png), [started](images/Test2-ec2-start.png) |
+| 3. Recovery point | Posts after restore: the post made after the snapshot is gone | [view](images/test3-posts-after-restore.png) |
+| 4. Full recovery | Restored RDS database, and WordPress working again | [rds restored](images/Test4-wp-rds-restored.png), [rds recovery](images/Test4-rds-full-recovery.png), [wordpress](images/test4-wordpress-after-full-recovery.png) |
+| 5. Monitoring | CloudWatch alarm and the SNS email | [alarm](images/Test5-Cloudwatch.png), [email](images/Sns.png) |
+
 ## Author
 
 Shristi Rai, MSc Cloud Computing graduate, London
